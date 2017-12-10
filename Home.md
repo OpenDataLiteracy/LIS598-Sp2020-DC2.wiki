@@ -1,3 +1,3 @@
 Welcome to the infx551-bookdown wiki!
 
-Check out the various wikis on the right sidebar.
+Check out the different wiki pages on the right sidebar.
