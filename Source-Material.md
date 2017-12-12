@@ -9,3 +9,5 @@ What is an API? A Simple Non-Technical Explanation: https://www.leverege.com/blo
 Understanding SOAP and REST Basics and Differences: https://blog.smartbear.com/apis/understanding-soap-and-rest-basics/
 
 Web APIs for Non-Programmers: https://schoolofdata.org/2013/11/18/web-apis-for-non-programmers/
+
+(Really nice site for viewing and parsing JSON: https://jsoneditoronline.org/)
