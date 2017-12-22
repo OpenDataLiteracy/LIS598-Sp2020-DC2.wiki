@@ -11,3 +11,5 @@ Understanding SOAP and REST Basics and Differences: https://blog.smartbear.com/a
 Web APIs for Non-Programmers: https://schoolofdata.org/2013/11/18/web-apis-for-non-programmers/
 
 (Really nice site for viewing and parsing JSON: https://jsoneditoronline.org/)
+
+No idea how you could use this, but cool use of data mining: https://twitter.com/blprnt/status/943965754218680320
